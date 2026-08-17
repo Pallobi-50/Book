@@ -1,0 +1,316 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333333;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+#root > div {
+  width: 90%;
+  max-width: 850px;
+  margin: auto;
+  padding: 55px 20px;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+h1 {
+  text-align: center;
+  font-size: 40px;
+  color: #333333;
+  margin-bottom: 35px;
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #444444;
+  font-size: 23px;
+  margin-top: 35px;
+}
+
+
+/* =========================
+   ADD BOOK FORM
+========================= */
+
+form {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 70%;
+  max-width: 500px;
+
+  padding: 14px 18px;
+
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+
+  background-color: #ffffff;
+
+  font-size: 16px;
+  color: #333333;
+
+  outline: none;
+
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #a5a5a5;
+}
+
+input:focus {
+  border-color: #999999;
+
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =========================
+   ADD BUTTON
+========================= */
+
+form button {
+  padding: 14px 23px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: #555555;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+}
+
+
+/* =========================
+   SEPARATOR
+========================= */
+
+hr {
+  border: none;
+  height: 1px;
+
+  background-color: #dddddd;
+
+  margin: 30px 0;
+}
+
+
+/* =========================
+   BOOK LIST
+========================= */
+
+ul {
+  list-style: none;
+
+  padding: 0;
+  margin: 20px 0;
+}
+
+
+/* =========================
+   BOOK CARD
+========================= */
+
+li {
+  display: flex;
+  align-items: center;
+
+  background-color: #ffffff;
+
+  margin-bottom: 14px;
+  padding: 18px 20px;
+
+  border-radius: 12px;
+
+  border: 1px solid #e2e2e2;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+
+  transition: 0.3s;
+}
+
+li:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   BOOK NAME
+========================= */
+
+li span {
+  flex: 1;
+
+  font-size: 17px;
+  font-weight: 500;
+
+  color: #3d3d3d;
+}
+
+
+/* =========================
+   ALL BUTTONS
+========================= */
+
+li button {
+  border: none;
+
+  border-radius: 7px;
+
+  padding: 8px 13px;
+
+  font-size: 13px;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+
+/* =========================
+   FAVOURITE STAR
+========================= */
+
+li button:first-child {
+  background-color: transparent;
+
+  color: #777777;
+
+  font-size: 25px;
+
+  padding: 3px 8px;
+
+  margin-right: 8px;
+}
+
+li button:first-child:hover {
+  color: #333333;
+
+  transform: scale(1.15);
+}
+
+
+/* =========================
+   DONE BUTTON
+========================= */
+
+li button:nth-last-child(2) {
+  background-color: #777777;
+
+  color: white;
+}
+
+li button:nth-last-child(2):hover {
+  background-color: #555555;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   DELETE BUTTON
+========================= */
+
+li button:last-child {
+  background-color: #b5b5b5;
+
+  color: white;
+}
+
+li button:last-child:hover {
+  background-color: #8f8f8f;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   EMPTY MESSAGE
+========================= */
+
+p {
+  text-align: center;
+
+  color: #999999;
+
+  font-size: 16px;
+
+  margin-top: 30px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  #root > div {
+    width: 95%;
+    padding: 35px 10px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  input {
+    width: 100%;
+    max-width: none;
+  }
+
+  form button {
+    width: 100%;
+  }
+
+  li {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  li span {
+    min-width: 150px;
+  }
+} 
